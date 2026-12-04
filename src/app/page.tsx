@@ -24,6 +24,8 @@ const GEAR_CHECKS = [
 ]
 
 const RELATED_LINKS = [
+  { label: 'Suede music sites and tools', href: 'https://suedeai.ai/music' },
+  { label: 'Independent musician software stack', href: 'https://suedeai.ai/musician-software-stack' },
   { label: 'Guitar rig archive of signal chains', href: 'https://dna.suedeai.ai/' },
   { label: 'Guitar forum for gear, pedalboards and tone', href: 'https://suede.social/' },
   { label: 'Guitar lessons and practice tools', href: 'https://guitarhub.org/' },
@@ -44,11 +46,17 @@ export default function HomePage() {
             Use these practical gear checklists to prepare a clear description
             or ask better questions before a handoff.
           </p>
-          <p className="mt-6 max-w-2xl border-l-2 border-white/30 pl-5 text-sm leading-relaxed text-white/70">
-            The suedeMarket marketplace has been retired. Listings, accounts and
-            transaction tools are no longer available. These guides remain available
-            as reference material.
-          </p>
+          <div className="mt-8 max-w-2xl rounded-lg bg-white p-6 text-[#0f0f14]">
+            <p className="text-sm leading-relaxed">
+              The suedeMarket marketplace has been retired. Every Suede music site,
+              from guitar practice and tone to songwriting and release planning, now
+              lives in one place.
+            </p>
+            <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-semibold">
+              <a href="https://suedeai.ai/music" className="underline underline-offset-4">Browse every Suede music site and tool</a>
+              <a href="https://suedeai.ai" className="underline underline-offset-4">Visit Suede</a>
+            </div>
+          </div>
           <div className="mt-8 flex flex-wrap gap-6">
             <Link href="#buying-guide" className="underline underline-offset-4">Read the buying checklist</Link>
             <Link href="#selling-guide" className="underline underline-offset-4">Prepare a gear description</Link>
