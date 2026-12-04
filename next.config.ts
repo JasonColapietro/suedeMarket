@@ -1,8 +1,12 @@
 import type { NextConfig } from 'next'
 
+const MUSIC_HUB = 'https://suedeai.ai/music'
+
 const nextConfig: NextConfig = {
-  async rewrites() {
-    return [{ source: '/ai-instructions', destination: '/ai-instructions.html' }]
+  // The marketplace is retired: every path, the guides included, 308s to
+  // Suede's music hub in one hop (owner direction, 2026-12-04).
+  async redirects() {
+    return [{ source: '/:path*', destination: MUSIC_HUB, permanent: true }]
   },
   images: {
     remotePatterns: [
