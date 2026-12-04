@@ -21,4 +21,3 @@ User-agent: MistralAI-User
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://market.suedeai.ai/sitemap.xml
