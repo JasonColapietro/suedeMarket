@@ -155,6 +155,14 @@ export default function HomePage() {
           <Link href="/ai-instructions" className="underline underline-offset-4">Source and citation guide</Link>
           <PolicyLinks className="[&_a]:underline [&_a]:underline-offset-4" />
         </div>
+        <nav aria-label="Suede Agent Studio products" className="mx-auto mt-6 max-w-7xl text-sm text-primary/75">
+          <a href="https://suedeai.app/" className="underline underline-offset-4">Suede Agent Studio</a>:
+            {" "}<a href="https://suedeai.app/features#product-sites-find" className="underline underline-offset-4">Find customers</a>
+            {" · "}<a href="https://suedeai.app/features#product-sites-answer" className="underline underline-offset-4">Answer and book</a>
+            {" · "}<a href="https://suedeai.app/features#product-sites-sell" className="underline underline-offset-4">Sell and get paid</a>
+            {" · "}<a href="https://suedeai.app/features#product-sites-grow" className="underline underline-offset-4">Market and grow</a>
+            {" · "}<a href="https://payments.suedeai.app/" className="underline underline-offset-4">Invoicing and text-to-pay</a>
+        </nav>
       </footer>
     </main>
   )
